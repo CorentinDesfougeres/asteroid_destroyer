@@ -1,8 +1,8 @@
 import pygame
-import circleshape
+from circleshape import CircleShape
 from constants import LINE_WIDTH, PLAYER_RADIUS, PLAYER_SPEED, PLAYER_TURN_SPEED
 
-class Player(circleshape.CircleShape):
+class Player(CircleShape):
     def __init__(self, x :float, y :float):
         super().__init__(x, y, PLAYER_RADIUS)
         self.rotation = 180 # in degrees from the positive y-axis, clockwise
