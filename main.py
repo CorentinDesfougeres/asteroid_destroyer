@@ -5,6 +5,7 @@ from constants import SCREEN_WIDTH, SCREEN_HEIGHT, MAX_FRAME_RATE
 from player import Player
 from asteroid import Asteroid
 from asteroidfield import AsteroidField
+from shot import Shot
 
 def main():
     pygame.init()
@@ -16,6 +17,7 @@ def main():
     updatable = pygame.sprite.Group()
     drawable = pygame.sprite.Group()
     asteroids = pygame.sprite.Group()
+    shots = pygame.sprite.Group()
 
     Player.containers = (updatable, drawable) # type: ignore
     player = Player(SCREEN_WIDTH / 2, SCREEN_HEIGHT / 2)
@@ -23,6 +25,8 @@ def main():
     AsteroidField.containers = (updatable) # type: ignore
     asteroid_field = AsteroidField()
     Asteroid.containers = (updatable, drawable, asteroids) # type: ignore
+
+    Shot.containers = (updatable, drawable, shots) # type: ignore
 
     while True:
         log_state()

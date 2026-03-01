@@ -8,6 +8,8 @@ LINE_WIDTH = 2
 PLAYER_RADIUS = 20
 PLAYER_TURN_SPEED = 300 # degrees per second
 PLAYER_SPEED = 200 # pixels per second
+PLAYER_SHOOT_COOLDOWN_SECONDS = 0.3 # seconds
+PLAYER_SHOOT_SPEED = 500 # pixels per second
 SHOT_RADIUS = 5
 
 #Asteroid settings
